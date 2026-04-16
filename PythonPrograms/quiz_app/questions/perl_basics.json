@@ -1,0 +1,67 @@
+[
+  {
+    "id": "pl_001",
+    "category": "Perl Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What sigil is used for scalar variables in Perl?",
+    "options": ["@", "%", "$", "&"],
+    "answer": "$",
+    "explanation": "$ for scalar, @ for array, % for hash, & for subroutine.",
+    "points": 1,
+    "hint": "Think 's' for scalar"
+  },
+  {
+    "id": "pl_002",
+    "category": "Perl Basics",
+    "type": "true_false",
+    "difficulty": "medium",
+    "question": "Perl requires you to declare variable types like `int` or `string`.",
+    "answer": false,
+    "explanation": "Perl is dynamically typed. Context determines if a scalar is number or string.",
+    "points": 1
+  },
+  {
+    "id": "pl_003",
+    "category": "Perl Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does `chomp` do in Perl?",
+    "options": ["Removes all whitespace", "Removes trailing newline", "Deletes the variable", "Converts to lowercase"],
+    "answer": "Removes trailing newline",
+    "explanation": "chomp removes the input record separator, usually \\n, from the end of a string.",
+    "points": 2
+  },
+  {
+    "id": "pl_004",
+    "category": "Perl Basics",
+    "type": "fill_blank",
+    "difficulty": "medium",
+    "question": "The default variable used in Perl loops and many functions is _____",
+    "answer": "$_",
+    "explanation": "$_ is the default topic variable. Many functions use it if no arg given.",
+    "points": 2
+  },
+  {
+    "id": "pl_005",
+    "category": "Perl Basics",
+    "type": "code_output",
+    "difficulty": "medium",
+    "question": "What does this print?",
+    "code": "@arr = (1, 2, 3);\nprint scalar @arr;",
+    "answer": "3",
+    "explanation": "In scalar context, an array returns its length.",
+    "points": 2
+  },
+  {
+    "id": "pl_006",
+    "category": "Perl Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which operator is used for string concatenation in Perl?",
+    "options": ["+", ".", "&", "++"],
+    "answer": ".",
+    "explanation": "Dot. joins strings. + is only for numeric addition.",
+    "points": 1
+  }
+]

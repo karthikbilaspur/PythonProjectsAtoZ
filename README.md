@@ -58,3 +58,47 @@ DayXX/
 ### Next Up
 - [ ] Day 11: Iterators, generators, decorators
 - [ ] Day 12: Advanced data structures - collections, heapq, bisect
+
+APIs & Web
+Weather App: Get current weather using requests + OpenWeather API
+Currency Converter: Live rates from an exchange rate API
+Random Joke Generator: Fetch jokes from icanhazdadjoke API
+NASA Picture of the Day: Display APOD title and explanation
+GitHub Profile Viewer: Enter username, get repos and followers
+Dictionary App: Word definitions using Free Dictionary API
+Movie Info Finder: Search OMDB API for movie details
+News Headline Scraper: Use requests + BeautifulSoup on news site
+Wikipedia Summary: Enter topic, get first paragraph
+QR Code Generator: Turn text or URL into QR code with qrcode
+URL Shortener: Map long URLs to short codes in a dict
+Crypto Price Tracker: Get Bitcoin/Ethereum price from CoinGecko API
+ISS Location Tracker: Plot International Space Station on map
+Pokémon Info Lookup: Use PokéAPI to show stats
+Website Status Checker: Check if sites return 200 OK
+Automation & Utilities
+Alarm Clock: Plays sound after set time with time.sleep
+Desktop Notifier: Pop up reminders using plyer
+Website Blocker: Edit hosts file to block sites during work hours
+Automated Email Sender: Send emails with smtplib
+Birthday Reminder: Check dates from file, notify if today
+Screenshot Taker: Auto screenshot every X minutes with pyautogui
+YouTube Video Downloader: Use pytube for basic downloads
+Image Downloader: Download all images from a webpage
+Bulk Email Verifier: Check if emails have valid format
+Wi-Fi Password Viewer: On Windows, show saved networks
+Clipboard Manager: Save clipboard history with pyperclip
+Pomodoro Timer: 25 min work, 5 min break cycles
+Countdown Timer: Set minutes, count down to zero
+Unit Converter: Length, weight, volume conversions
+Text to Speech: Read text aloud with pyttsx3
+Data Visualization & GUI
+Bar Chart Maker: Plot data with matplotlib
+Pie Chart Expense Plot: Visualize CSV expenses
+Line Graph Stock Price: Plot fake stock data over time
+Calculator with Tkinter: GUI buttons for math operations
+Digital Clock GUI: Live time update with tkinter
+Login Form GUI: Username and password fields
+Image Viewer: Next and previous buttons for folder
+Simple Paint App: Draw with mouse using tkinter
+To Do List GUI: Add and check off tasks visually
+Weight Tracker: Input daily weight, plot progress

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "wolf",
+    "name": "gloom wolf",
+    "hp": 12,
+    "damage": "1d6",
+    "desc": "Eyes like wet coal. It moves without sound.",
+    "loot": ["wolf_pelt"],
+    "spawns_if": {"flag": "wolves_arrived", "room": "forest_entrance"}
+  },
+  {
+    "id": "forge_spirit",
+    "name": "forge spirit",
+    "hp": 30,
+    "damage": "2d4",
+    "desc": "Heat without form. It hates the cold and the dark.",
+    "weakness": ["doran_lantern", "lit_torch"],
+    "weakness_mult": 2
+  }
+]

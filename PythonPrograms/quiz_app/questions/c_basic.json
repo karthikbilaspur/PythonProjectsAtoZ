@@ -1,0 +1,76 @@
+[
+  {
+    "id": "c_001",
+    "category": "C Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the size of `int` on most modern 64-bit systems using gcc?",
+    "options": ["2 bytes", "4 bytes", "8 bytes", "Depends on value"],
+    "answer": "4 bytes",
+    "explanation": "int is typically 4 bytes on both 32-bit and 64-bit systems. long changes.",
+    "points": 2
+  },
+  {
+    "id": "c_002",
+    "category": "C Basics",
+    "type": "true_false",
+    "difficulty": "medium",
+    "question": "C arrays do bounds checking automatically.",
+    "answer": false,
+    "explanation": "C does no bounds checking. Accessing arr[10] on size 5 array is undefined behavior.",
+    "points": 1
+  },
+  {
+    "id": "c_003",
+    "category": "C Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which operator is used to get the address of a variable?",
+    "options": ["*", "&", "->", "@"],
+    "answer": "&",
+    "explanation": "&x gives address of x. *ptr dereferences a pointer.",
+    "points": 1
+  },
+  {
+    "id": "c_004",
+    "category": "C Basics",
+    "type": "fill_blank",
+    "difficulty": "medium",
+    "question": "The function used to allocate memory on the heap is _____",
+    "answer": "malloc",
+    "explanation": "malloc(size) allocates bytes and returns void pointer. Must be freed.",
+    "points": 1
+  },
+  {
+    "id": "c_005",
+    "category": "C Basics",
+    "type": "code_output",
+    "difficulty": "medium",
+    "question": "What does this print?",
+    "code": "int x = 5;\nprintf(\"%d\", x++);",
+    "answer": "5",
+    "explanation": "Post-increment x++ returns the old value 5, then increments x to 6.",
+    "points": 2
+  },
+  {
+    "id": "c_006",
+    "category": "C Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does `NULL` typically represent?",
+    "options": ["0", "Pointer to address 0", "Empty string", "Undefined"],
+    "answer": "Pointer to address 0",
+    "explanation": "NULL is a macro for a null pointer constant, usually ((void*)0).",
+    "points": 2
+  },
+  {
+    "id": "c_007",
+    "category": "C Basics",
+    "type": "numeric",
+    "difficulty": "medium",
+    "question": "After: int a[5] = {1,2}; What is the value of a[4]?",
+    "answer": 0,
+    "explanation": "Partial initialization sets remaining elements to 0.",
+    "points": 2
+  }
+]

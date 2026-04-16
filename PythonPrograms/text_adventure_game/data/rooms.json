@@ -1,0 +1,150 @@
+[
+  {
+    "id": "forest_entrance",
+    "name": "Forest Entrance",
+    "desc": "Massive pines block the sun. Claw marks score the bark at eye level. An abandoned cart lies tipped in the ditch, its wheel broken.",
+    "desc_night": "The pines are black pillars. Something moves between them, but never steps into view.",
+    "desc_first": "Fresh tracks, human and booted, lead north past the cart. They don't come back.",
+    "exits": {"north": "whispering_creek", "south": "aethel_outskirts"},
+    "items": ["rusty_sword", "broken_wheel"],
+    "npcs": [],
+    "flags_required": {},
+    "flags_set_on_enter": {}
+  },
+  {
+    "id": "whispering_creek",
+    "name": "Whispering Creek",
+    "desc": "The water runs uphill, slow and black. A ferryman's pole stands upright in the bank with no boat in sight.",
+    "desc_night": "The creek whispers names. One of them is yours.",
+    "desc_first": "The pole vibrates faintly, as if someone unseen is leaning on it.",
+    "exits": {"south": "forest_entrance", "north": "chapel_ruins"},
+    "exits_blocked": {
+      "north": {
+        "flag_needed": "ferryman_paid",
+        "blocked_msg": "The creek is too wide and the water looks wrong. You won't cross without help."
+      }
+    },
+    "items": ["ferryman_coin"],
+    "npcs": ["ferryman_echo"],
+    "flags_required": {},
+    "puzzle": {
+      "type": "riddle",
+      "trigger": "talk to ferryman",
+      "question": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",
+      "answer": "echo",
+      "reward_flag": "ferryman_riddle_solved",
+      "reward_text": "The pole stops vibrating. A path of stones rises from the creek."
+    }
+  },
+  {
+    "id": "chapel_ruins",
+    "name": "Chapel Ruins",
+    "desc": "Vines choke the stone walls. A statue of a weeping knight stands before heavy doors.",
+    "desc_first": "Inscription at the knight's feet: 'Only the burdened may pass'.",
+    "exits": {"south": "whispering_creek", "down": "sunken_forge_entrance"},
+    "exits_blocked": {
+      "down": {
+        "flag_needed": "chapel_door_open",
+        "blocked_msg": "The stone doors do not budge. They feel heavier than stone should."
+      }
+    },
+    "items": ["doran_journal"],
+    "npcs": [],
+    "flags_required": {},
+    "puzzle": {
+      "type": "burden_check",
+      "trigger": "enter down",
+      "check_inventory": ["rusty_sword", "broken_wheel"],
+      "success_flag": "chapel_door_open",
+      "success_text": "The knight's statue shifts. The weight you carry answers the inscription. The doors grind open.",
+      "fail_text": "The doors ignore you. The inscription mocks you: 'Only the burdened may pass'."
+    }
+  },
+  {
+    "id": "doran_camp",
+    "name": "Doran's Camp",
+    "desc": "A cold fire pit. Bedroll soaked. Pack left open like he meant to come back.",
+    "desc_first": "The ashes are days old. Something big circled the camp but didn't enter.",
+    "exits": {"up": "chapel_ruins"},
+    "items": ["doran_lantern", "doran_pack"],
+    "npcs": [],
+    "flags_required": {},
+    "flags_set_on_enter": {"found_doran_camp": true}
+  },
+  {
+    "id": "sunken_forge_entrance",
+    "name": "Sunken Forge Stair",
+    "desc": "Stone steps descend into steam and darkness. The air is warm and wet. Water laps at the third step.",
+    "exits": {"up": "chapel_ruins", "down": "forge_chamber"},
+    "items": [],
+    "npcs": [],
+    "flags_required": {"chapel_door_open": true},
+    "flags_set_on_enter": {"entered_forge": true}
+  },
+  {
+    "id": "forge_chamber",
+    "name": "Forge Chamber",
+    "desc": "Waist deep water. Steam hisses from cracks in the walls. In the center, an anvil sits on a dry island of stone.",
+    "desc_first": "Heat rolls off the water. This place is alive, or remembering how to be.",
+    "exits": {"up": "sunken_forge_entrance", "east": "valve_room_1", "west": "valve_room_2", "north": "valve_room_3"},
+    "items": [],
+    "npcs": ["doran_fused"],
+    "flags_required": {},
+    "puzzle": {
+      "type": "multi_stage",
+      "trigger": "examine anvil",
+      "stages_needed": ["valve1_open", "valve2_open", "valve3_open"],
+      "success_flag": "forge_drained",
+      "success_text": "The water gurgles and drains. The anvil is now reachable. Doran looks up.",
+      "fail_text": "The anvil is surrounded by scalding water. You can't reach it."
+    }
+  },
+  {
+    "id": "valve_room_1",
+    "name": "Valve Room East",
+    "desc": "A rusted wheel on the wall. Pipes sweat above. Faint light comes from nowhere.",
+    "exits": {"west": "forge_chamber"},
+    "items": [],
+    "npcs": [],
+    "puzzle": {
+      "type": "light_puzzle",
+      "trigger": "use doran_lantern",
+      "flag_needed": "has_doran_lantern",
+      "success_flag": "valve1_open",
+      "success_text": "The lantern's steady light calms the room. The wheel turns easily now. You hear water moving.",
+      "fail_text": "The wheel is stuck. The shadows feel heavy."
+    }
+  },
+  {
+    "id": "valve_room_2",
+    "name": "Valve Room West",
+    "desc": "Another wheel, half submerged. Scratches on the wall: 'It takes weight'.",
+    "exits": {"east": "forge_chamber"},
+    "items": [],
+    "npcs": [],
+    "puzzle": {
+      "type": "burden_check",
+      "trigger": "use valve",
+      "check_inventory": ["rusty_sword", "broken_wheel", "doran_pack"],
+      "success_flag": "valve2_open",
+      "success_text": "You brace with the weight you're carrying. The wheel screams, then turns. Water level drops.",
+      "fail_text": "You aren't heavy enough. The wheel won't budge."
+    }
+  },
+  {
+    "id": "valve_room_3",
+    "name": "Valve Room North",
+    "desc": "Third wheel. The wall here is hot to the touch. A mural shows a flame being handed to a town.",
+    "exits": {"south": "forge_chamber"},
+    "items": ["ember_seed"],
+    "npcs": [],
+    "flags_required": {"valve1_open": true, "valve2_open": true},
+    "puzzle": {
+      "type": "item_take",
+      "trigger": "take ember_seed",
+      "success_flag": "valve3_open",
+      "success_text": "As you lift the Ember Seed, the last wheel spins on its own. The forge exhales.",
+      "note": "Taking the Ember Seed is the final valve"
+    }
+  }
+]

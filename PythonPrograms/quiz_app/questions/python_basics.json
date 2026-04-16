@@ -1,0 +1,101 @@
+[
+  {
+    "id": "py_001",
+    "category": "Python Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the output of: print([i for i in range(5) if i % 2])",
+    "options": ["[1, 3]", "[0, 2, 4]", "[1, 3, 5]", "[0, 1, 2, 3, 4]"],
+    "answer": "[1, 3]",
+    "explanation": "i % 2 is truthy for odd numbers, so it filters 1 and 3.",
+    "points": 1,
+    "hint": "Check what i % 2 returns for odd vs even"
+  },
+  {
+    "id": "py_002",
+    "category": "Python Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which method is used to add an element to the end of a list?",
+    "options": ["add()", "append()", "insert()", "push()"],
+    "answer": "append()",
+    "explanation": "append() adds a single element to the end. insert() needs an index.",
+    "points": 1,
+    "hint": "Same name as adding to a document"
+  },
+  {
+    "id": "py_003",
+    "category": "Python Basics",
+    "type": "true_false",
+    "difficulty": "medium",
+    "question": "In Python, tuples are mutable data types.",
+    "answer": false,
+    "explanation": "Tuples are immutable. You cannot change elements after creation.",
+    "points": 1
+  },
+  {
+    "id": "py_004",
+    "category": "Python Basics",
+    "type": "fill_blank",
+    "difficulty": "medium",
+    "question": "The keyword used to define an anonymous function in Python is _____",
+    "answer": "lambda",
+    "explanation": "lambda creates small anonymous functions: lambda x: x*2",
+    "points": 2
+  },
+  {
+    "id": "py_005",
+    "category": "Data Structures",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the time complexity of accessing an element in a Python list by index?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": "O(1)",
+    "explanation": "Lists are dynamic arrays, so index access is constant time.",
+    "points": 1
+  },
+  {
+    "id": "py_006",
+    "category": "Data Structures",
+    "type": "numeric",
+    "difficulty": "medium",
+    "question": "How many comparisons in worst case for binary search on 1000 elements?",
+    "answer": 10,
+    "explanation": "ceil(log2(1000)) = ceil(9.97) = 10 comparisons",
+    "points": 2
+  },
+  {
+    "id": "py_007",
+    "category": "General Programming",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "question": "Which of these are mutable types in Python?",
+    "options": ["list", "tuple", "dict", "str", "set"],
+    "answer": ["list", "dict", "set"],
+    "explanation": "Lists, dicts, and sets can be changed in-place.",
+    "points": 2,
+    "hint": "Think about which ones you can append to or update"
+  },
+  {
+    "id": "py_008",
+    "category": "Python Basics",
+    "type": "code_output",
+    "difficulty": "medium",
+    "question": "What does this print?",
+    "code": "x = [1, 2, 3]\ny = x\ny.append(4)\nprint(len(x))",
+    "answer": "4",
+    "explanation": "y = x makes y reference the same list, so appending to y changes x.",
+    "points": 2
+  },
+  {
+    "id": "py_009",
+    "category": "Logic",
+    "type": "ordering",
+    "difficulty": "medium",
+    "question": "Order these by execution: List comprehension stages",
+    "items": ["Output expression", "for clause", "if clause", "Result list"],
+    "answer": ["for clause", "if clause", "Output expression", "Result list"],
+    "explanation": "Comprehension runs: for -> if filter -> output -> collect",
+    "points": 3
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "rb_001",
+    "category": "Ruby Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does `puts` do in Ruby?",
+    "options": ["Puts string to array", "Prints with newline", "Prints without newline", "Pauses execution"],
+    "answer": "Prints with newline",
+    "explanation": "`puts` outputs the string and adds a newline. `print` does not add newline.",
+    "points": 1,
+    "hint": "Think 'put string'"
+  },
+  {
+    "id": "rb_002",
+    "category": "Ruby Basics",
+    "type": "true_false",
+    "difficulty": "medium",
+    "question": "In Ruby, everything is an object, including integers and nil.",
+    "answer": true,
+    "explanation": "Unlike some languages, Ruby treats integers, nil, and even classes as objects.",
+    "points": 1
+  },
+  {
+    "id": "rb_003",
+    "category": "Ruby Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which symbol is used for instance variables in Ruby?",
+    "options": ["$", "@", "@@", "%"],
+    "answer": "@",
+    "explanation": "@var is instance variable. @@var is class variable. $var is global.",
+    "points": 2
+  },
+  {
+    "id": "rb_004",
+    "category": "Ruby Basics",
+    "type": "fill_blank",
+    "difficulty": "medium",
+    "question": "Ruby blocks are defined using `do...end` or _____",
+    "answer": "{}",
+    "explanation": "Blocks can use do/end or curly braces {}. Braces have higher precedence.",
+    "points": 1
+  },
+  {
+    "id": "rb_005",
+    "category": "Ruby Basics",
+    "type": "code_output",
+    "difficulty": "medium",
+    "question": "What does this print?",
+    "code": "arr = [1, 2, 3]\narr.map { |x| x * 2 }\nputs arr.length",
+    "answer": "3",
+    "explanation": "map returns a new array and does not modify arr. So length is still 3.",
+    "points": 2
+  },
+  {
+    "id": "rb_006",
+    "category": "Ruby Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does `nil?` method check for?",
+    "options": ["If variable is undefined", "If value is nil", "If string is empty", "If array has no elements"],
+    "answer": "If value is nil",
+    "explanation": "Every object responds to nil? but only nil returns true.",
+    "points": 1
+  }
+]

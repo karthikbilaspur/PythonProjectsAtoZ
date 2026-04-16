@@ -1,0 +1,18 @@
+[
+  {
+    "id": "torch",
+    "name": "torch",
+    "requires": ["stick", "cloth"],
+    "consumes": ["stick", "cloth"],
+    "result": "lit_torch",
+    "text": "You bind the cloth to the stick. It won't light without fire."
+  },
+  {
+    "id": "light_torch",
+    "name": "light torch",
+    "requires": ["torch", "doran_lantern"],
+    "consumes": ["torch"],
+    "result": "lit_torch",
+    "text": "You touch the torch to Doran's lantern. It catches with a steady flame."
+  }
+]

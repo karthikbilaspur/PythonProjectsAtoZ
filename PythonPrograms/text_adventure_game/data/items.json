@@ -1,0 +1,125 @@
+[
+  {
+    "id": "rusty_sword",
+    "name": "rusty sword",
+    "desc": "Pitted and dull, but it has weight. Better than fists.",
+    "can_take": true,
+    "weight": 3,
+    "tags": ["weapon", "burden", "metal"],
+    "use_targets": {
+      "goblin": "combat +3 damage",
+      "vines": "cuts through thick vines at the creek"
+    }
+  },
+  {
+    "id": "broken_wheel",
+    "name": "broken cart wheel",
+    "desc": "Half a wagon wheel. Heavy, useless, but solid.",
+    "can_take": true,
+    "weight": 5,
+    "tags": ["burden", "wood"],
+    "use_targets": {}
+  },
+  {
+    "id": "ferryman_coin",
+    "name": "ferryman's coin",
+    "desc": "Worn smooth. No markings, but it feels like a memory.",
+    "can_take": true,
+    "weight": 0,
+    "tags": ["currency", "memory"],
+    "use_targets": {
+      "ferryman_echo": "pays the toll. Sets flag ferryman_paid"
+    }
+  },
+  {
+    "id": "doran_lantern",
+    "name": "Doran's lantern",
+    "desc": "Dented tin. The flame inside never flickers, even underwater.",
+    "can_take": true,
+    "weight": 1,
+    "tags": ["light", "quest"],
+    "use_targets": {
+      "dark_room": "reveals hidden text and calms spirits"
+    },
+    "flags_set_on_take": {"has_doran_lantern": true}
+  },
+  {
+    "id": "doran_pack",
+    "name": "Doran's pack",
+    "desc": "Leather, waterlogged. Contains soaked rations and a journal.",
+    "can_take": true,
+    "weight": 4,
+    "tags": ["burden", "container"],
+    "examine_text": "You open the pack. Inside is Doran's journal. Last entry: 'The forge is flooded. The flame sleeps below. If I don't return, the town will.'",
+    "flags_set_on_examine": {"read_doran_journal": true}
+  },
+  {
+    "id": "doran_journal",
+    "name": "Doran's journal",
+    "desc": "Water damaged pages. The last entry is still legible.",
+    "can_take": false,
+    "weight": 0,
+    "tags": ["lore"],
+    "examine_text": "'The forge is flooded. The flame sleeps below. If I don't return, the town will.'"
+  },
+  {
+    "id": "ember_seed",
+    "name": "Ember Seed",
+    "desc": "A coal no bigger than a thumb. It pulses with warmth like a heartbeat.",
+    "can_take": true,
+    "weight": 0,
+    "tags": ["quest", "magic", "fire"],
+    "use_targets": {
+      "belltower": "relights the Everlantern",
+      "forge_anvil": "triggers final choice"
+    },
+    "flags_set_on_take": {"has_ember_seed": true}
+  }, 
+  {
+    "id": "rusty_sword",
+    "name": "rusty sword",
+    "desc": "Pitted and dull, but it has weight. Better than fists.",
+    "can_take": true,
+    "weight": 3,
+    "type": "weapon",
+    "damage": "1d6+1",
+    "uses": 8,
+    "tags": ["weapon", "burden", "metal"]
+  },
+  {
+    "id": "doran_pack",
+    "name": "Doran's pack",
+    "desc": "Leather, waterlogged.",
+    "can_take": true,
+    "weight": 4,
+    "type": "container",
+    "contains": ["doran_journal", "rations"],
+    "tags": ["burden", "container"]
+  },
+  {
+    "id": "stick",
+    "name": "stick",
+    "desc": "A straight branch, dry enough to burn.",
+    "can_take": true,
+    "weight": 1,
+    "type": "material"
+  },
+  {
+    "id": "cloth",
+    "name": "cloth",
+    "desc": "Torn from a shirt. Smells faintly of smoke.",
+    "can_take": true,
+    "weight": 0,
+    "type": "material"
+  },
+  {
+    "id": "lit_torch",
+    "name": "lit torch",
+    "desc": "Burns clean and bright. The Gloomwood seems to lean away from it.",
+    "can_take": true,
+    "weight": 2,
+    "type": "light",
+    "tags": ["light", "fire"],
+    "uses": 20
+  }
+]

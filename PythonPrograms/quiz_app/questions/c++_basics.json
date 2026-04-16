@@ -1,0 +1,77 @@
+[
+  {
+    "id": "cpp_001",
+    "category": "C++ Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which feature does C++ have that C does not?",
+    "options": ["Pointers", "Structs", "Classes", "printf"],
+    "answer": "Classes",
+    "explanation": "C++ added OOP with classes, inheritance, polymorphism. C only has structs.",
+    "points": 1
+  },
+  {
+    "id": "cpp_002",
+    "category": "C++ Basics",
+    "type": "true_false",
+    "difficulty": "medium",
+    "question": "`std::cout` and `printf` are interchangeable with no differences.",
+    "answer": false,
+    "explanation": "cout is type-safe C++ stream, printf is C function using format strings. Different headers and behavior.",
+    "points": 1
+  },
+  {
+    "id": "cpp_003",
+    "category": "C++ Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does `new` return if allocation fails by default?",
+    "options": ["NULL", "nullptr", "Throws std::bad_alloc", "0"],
+    "answer": "Throws std::bad_alloc",
+    "explanation": "By default new throws. Use new(nothrow) to get nullptr instead.",
+    "points": 2
+  },
+  {
+    "id": "cpp_004",
+    "category": "C++ Basics",
+    "type": "fill_blank",
+    "difficulty": "medium",
+    "question": "To avoid copying large objects, pass by _____ reference",
+    "answer": "const",
+    "explanation": "const Type& avoids copy and prevents modification. Common for function params.",
+    "points": 2
+  },
+  {
+    "id": "cpp_005",
+    "category": "C++ Basics",
+    "type": "code_output",
+    "difficulty": "medium",
+    "question": "What does this print?",
+    "code": "int x = 5;\nint& ref = x;\nref = 10;\ncout << x;",
+    "answer": "10",
+    "explanation": "ref is a reference/alias to x. Changing ref changes x.",
+    "points": 2
+  },
+  {
+    "id": "cpp_006",
+    "category": "C++ Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which STL container stores unique sorted elements?",
+    "options": ["vector", "list", "set", "map"],
+    "answer": "set",
+    "explanation": "std::set keeps elements sorted and unique. map stores key-value pairs.",
+    "points": 1
+  },
+  {
+    "id": "cpp_007",
+    "category": "C++ Basics",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "question": "Which of these are part of RAII in C++?",
+    "options": ["Constructors acquire resources", "Destructors release resources", "Manual free() calls", "Smart pointers"],
+    "answer": ["Constructors acquire resources", "Destructors release resources", "Smart pointers"],
+    "explanation": "RAII = Resource Acquisition Is Initialization. Manual free is the opposite.",
+    "points": 3
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "php_001",
+    "category": "PHP Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do you start a PHP block?",
+    "options": ["<php>", "<?php", "<script>", "<?"],
+    "answer": "<?php",
+    "explanation": "<?php is the standard opening tag. Short tag <? depends on config.",
+    "points": 1
+  },
+  {
+    "id": "php_002",
+    "category": "PHP Basics",
+    "type": "true_false",
+    "difficulty": "medium",
+    "question": "PHP variable names are case sensitive.",
+    "answer": true,
+    "explanation": "$name and $Name are different variables. But function names are not case sensitive.",
+    "points": 1
+  },
+  {
+    "id": "php_003",
+    "category": "PHP Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which superglobal contains form data sent via POST?",
+    "options": ["$_GET", "$_POST", "$_FORM", "$_DATA"],
+    "answer": "$_POST",
+    "explanation": "$_POST is an associative array of variables passed via HTTP POST.",
+    "points": 1
+  },
+  {
+    "id": "php_004",
+    "category": "PHP Basics",
+    "type": "fill_blank",
+    "difficulty": "medium",
+    "question": "To check if a variable is set and not null, use function _____",
+    "answer": "isset",
+    "explanation": "isset($var) returns false if $var is not set or is null.",
+    "points": 2
+  },
+  {
+    "id": "php_005",
+    "category": "PHP Basics",
+    "type": "code_output",
+    "difficulty": "medium",
+    "question": "What does this output?",
+    "code": "$a = '5';\n$b = 2;\necho $a + $b;",
+    "answer": "7",
+    "explanation": "PHP converts '5' to int for arithmetic. + is always numeric addition.",
+    "points": 2
+  },
+  {
+    "id": "php_006",
+    "category": "PHP Basics",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which operator concatenates strings in PHP?",
+    "options": ["+", ".", "&", "++"],
+    "answer": ".",
+    "explanation": "Dot. is for string concatenation. + does numeric addition and type juggling.",
+    "points": 1
+  },
+  {
+    "id": "php_007",
+    "category": "PHP Basics",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "question": "Which of these are valid ways to create an array in PHP?",
+    "options": ["array(1,2,3)", "[1,2,3]", "$arr = 1,2,3", "$arr[] = 1"],
+    "answer": ["array(1,2,3)", "[1,2,3]"],
+    "explanation": "array() works in all versions. [] syntax since PHP 5.4. $arr[] appends one item.",
+    "points": 2
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-04-14",
+    "total_questions": 45
+  },
+  "categories": {
+    "python_basics": {
+      "name": "Python Basics",
+      "description": "Intermediate Python concepts, syntax, and stdlib",
+      "questions": [
+        {
+          "id": "py_001",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What is the output of: print([i for i in range(5) if i % 2])",
+          "options": ["[1, 3]", "[0, 2, 4]", "[1, 3, 5]", "[0, 1, 2, 3, 4]"],
+          "answer": "[1, 3]",
+          "explanation": "i % 2 is truthy for odd numbers, so it filters 1 and 3.",
+          "points": 1
+        },
+        {
+          "id": "py_002",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which method is used to add an element to the end of a list?",
+          "options": ["add()", "append()", "insert()", "push()"],
+          "answer": "append()",
+          "explanation": "append() adds a single element to the end. insert() needs an index.",
+          "points": 1
+        },
+        {
+          "id": "py_003",
+          "type": "true_false",
+          "difficulty": "medium",
+          "question": "In Python, tuples are mutable data types.",
+          "answer": false,
+          "explanation": "Tuples are immutable. You cannot change elements after creation.",
+          "points": 1
+        },
+        {
+          "id": "py_004",
+          "type": "fill_blank",
+          "difficulty": "medium",
+          "question": "The keyword used to define an anonymous function in Python is _____",
+          "answer": "lambda",
+          "explanation": "lambda creates small anonymous functions: lambda x: x*2",
+          "points": 2
+        },
+        {
+          "id": "py_005",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What does `dict.get('key')` return if 'key' doesn't exist?",
+          "options": ["KeyError", "None", "False", "0"],
+          "answer": "None",
+          "explanation": "dict.get() returns None by default instead of raising KeyError.",
+          "points": 1
+        },
+        {
+          "id": "py_006",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which of these creates a set with one element?",
+          "options": ["{1}", "[1]", "(1)", "{1:1}"],
+          "answer": "{1}",
+          "explanation": "(1) is just an int in parentheses. {1:1} is a dict.",
+          "points": 1
+        },
+        {
+          "id": "py_007",
+          "type": "numeric",
+          "difficulty": "medium",
+          "question": "What is the value of 2 ** 3 ** 2 in Python?",
+          "answer": 512,
+          "explanation": "** is right-associative, so 3**2=9, then 2**9=512",
+          "points": 2
+        },
+        {
+          "id": "py_008",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What will `len('hello\\nworld')` return?",
+          "options": ["10", "11", "12", "Error"],
+          "answer": "11",
+          "explanation": "\\n counts as one character. 5 + 1 + 5 = 11",
+          "points": 1
+        },
+        {
+          "id": "py_009",
+          "type": "true_false",
+          "difficulty": "medium",
+          "question": "`is` and `==` always return the same result in Python.",
+          "answer": false,
+          "explanation": "`is` checks identity, `==` checks equality. [1] == [1] is True but [1] is [1] is False",
+          "points": 2
+        },
+        {
+          "id": "py_010",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which module would you use for regular expressions?",
+          "options": ["regex", "re", "regexp", "pyre"],
+          "answer": "re",
+          "explanation": "The built-in module is `re`. `regex` is a third-party alternative.",
+          "points": 1
+        }
+      ]
+    },
+    "data_structures": {
+      "name": "Data Structures & Algorithms",
+      "description": "Medium-level DSA concepts",
+      "questions": [
+        {
+          "id": "ds_001",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What is the time complexity of accessing an element in a Python list by index?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+          "answer": "O(1)",
+          "explanation": "Lists are implemented as dynamic arrays, so index access is constant time.",
+          "points": 1
+        },
+        {
+          "id": "ds_002",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which data structure uses LIFO order?",
+          "options": ["Queue", "Stack", "Heap", "Tree"],
+          "answer": "Stack",
+          "explanation": "LIFO = Last In First Out, which describes a stack.",
+          "points": 1
+        },
+        {
+          "id": "ds_003",
+          "type": "true_false",
+          "difficulty": "medium",
+          "question": "A binary search can be performed on an unsorted list.",
+          "answer": false,
+          "explanation": "Binary search requires the list to be sorted to work correctly.",
+          "points": 1
+        },
+        {
+          "id": "ds_004",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "In a max-heap, where is the largest element located?",
+          "options": ["At any leaf", "At the root", "At the last index", "Cannot determine"],
+          "answer": "At the root",
+          "explanation": "Max-heap property: parent >= children, so root is always max.",
+          "points": 2
+        },
+        {
+          "id": "ds_005",
+          "type": "numeric",
+          "difficulty": "medium",
+          "question": "How many comparisons in worst case for binary search on 1000 elements?",
+          "answer": 10,
+          "explanation": "ceil(log2(1000)) = ceil(9.97) = 10 comparisons",
+          "points": 2
+        },
+        {
+          "id": "ds_006",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which operation is O(n) for a Python dict?",
+          "options": ["Lookup by key", "Insert", "Delete by key", "dict.keys() iteration"],
+          "answer": "dict.keys() iteration",
+          "explanation": "Iterating all keys is O(n). Lookup/insert/delete average O(1).",
+          "points": 2
+        },
+        {
+          "id": "ds_007",
+          "type": "fill_blank",
+          "difficulty": "medium",
+          "question": "The data structure that uses FIFO order is called a _____",
+          "answer": "queue",
+          "explanation": "FIFO = First In First Out, which is a queue.",
+          "points": 1
+        }
+      ]
+    },
+    "general_programming": {
+      "name": "General Programming",
+      "description": "Concepts that apply across languages",
+      "questions": [
+        {
+          "id": "gp_001",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What does API stand for?",
+          "options": ["Application Programming Interface", "Automated Program Instruction", "Applied Process Integration", "Advanced Python Implementation"],
+          "answer": "Application Programming Interface",
+          "explanation": "API defines how software components should interact.",
+          "points": 1
+        },
+        {
+          "id": "gp_002",
+          "type": "true_false",
+          "difficulty": "medium",
+          "question": "Recursion always uses less memory than iteration.",
+          "answer": false,
+          "explanation": "Recursion uses call stack memory and often uses more than iteration.",
+          "points": 1
+        },
+        {
+          "id": "gp_003",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which is NOT a pillar of OOP?",
+          "options": ["Encapsulation", "Polymorphism", "Compilation", "Inheritance"],
+          "answer": "Compilation",
+          "explanation": "The 4 pillars are Encapsulation, Abstraction, Inheritance, Polymorphism.",
+          "points": 1
+        },
+        {
+          "id": "gp_004",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What does SQL stand for?",
+          "options": ["Structured Query Language", "Simple Question Language", "Standard Query Logic", "System Query Layer"],
+          "answer": "Structured Query Language",
+          "explanation": "SQL is used to communicate with databases.",
+          "points": 1
+        },
+        {
+          "id": "gp_005",
+          "type": "fill_blank",
+          "difficulty": "medium",
+          "question": "Git command to download a repository for the first time: git _____",
+          "answer": "clone",
+          "explanation": "git clone <url> creates a local copy of a remote repo.",
+          "points": 2
+        },
+        {
+          "id": "gp_006",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which HTTP status code means 'Not Found'?",
+          "options": ["200", "301", "404", "500"],
+          "answer": "404",
+          "explanation": "404 indicates the server can't find the requested resource.",
+          "points": 1
+        },
+        {
+          "id": "gp_007",
+          "type": "true_false",
+          "difficulty": "medium",
+          "question": "JSON is a programming language.",
+          "answer": false,
+          "explanation": "JSON is a data format/notation, not a programming language.",
+          "points": 1
+        }
+      ]
+    },
+    "computer_science": {
+      "name": "Computer Science Concepts",
+      "description": "Core CS topics at intermediate level",
+      "questions": [
+        {
+          "id": "cs_001",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "How many bits are in 1 byte?",
+          "options": ["4", "8", "16", "32"],
+          "answer": "8",
+          "explanation": "Standard definition: 1 byte = 8 bits.",
+          "points": 1
+        },
+        {
+          "id": "cs_002",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What does CPU stand for?",
+          "options": ["Central Processing Unit", "Computer Primary Unit", "Central Program Utility", "Control Processing Unit"],
+          "answer": "Central Processing Unit",
+          "explanation": "The CPU executes instructions and is the brain of the computer.",
+          "points": 1
+        },
+        {
+          "id": "cs_003",
+          "type": "numeric",
+          "difficulty": "medium",
+          "question": "Convert binary 1010 to decimal.",
+          "answer": 10,
+          "explanation": "1*8 + 0*4 + 1*2 + 0*1 = 10",
+          "points": 2
+        },
+        {
+          "id": "cs_004",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which logic gate outputs True only when both inputs are True?",
+          "options": ["OR", "AND", "XOR", "NAND"],
+          "answer": "AND",
+          "explanation": "AND gate: True AND True = True, all other combos = False",
+          "points": 1
+        },
+        {
+          "id": "cs_005",
+          "type": "true_false",
+          "difficulty": "medium",
+          "question": "RAM is non-volatile memory.",
+          "answer": false,
+          "explanation": "RAM is volatile - it loses data when power is off. ROM/SSD are non-volatile.",
+          "points": 1
+        },
+        {
+          "id": "cs_006",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What does DNS resolve?",
+          "options": ["IP to domain name", "Domain name to IP", "MAC to IP", "Port to service"],
+          "answer": "Domain name to IP",
+          "explanation": "DNS = Domain Name System. Translates google.com to an IP address.",
+          "points": 2
+        }
+      ]
+    },
+    "logic_puzzles": {
+      "name": "Logic & Reasoning",
+      "description": "Medium difficulty brain teasers",
+      "questions": [
+        {
+          "id": "lp_001",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "If all Bloops are Razzies and all Razzies are Lazzies, then all Bloops are definitely Lazzies.",
+          "options": ["True", "False", "Cannot be determined"],
+          "answer": "True",
+          "explanation": "This is transitive property: A→B, B→C, therefore A→C",
+          "points": 2
+        },
+        {
+          "id": "lp_002",
+          "type": "numeric",
+          "difficulty": "medium",
+          "question": "Next number in sequence: 2, 6, 12, 20, 30,?",
+          "answer": 42,
+          "explanation": "Pattern: n*(n+1). 1*2, 2*3, 3*4, 4*5, 5*6, 6*7=42",
+          "points": 2
+        },
+        {
+          "id": "lp_003",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "A farmer has 17 sheep. All but 9 die. How many are left?",
+          "options": ["8", "9", "17", "0"],
+          "answer": "9",
+          "explanation": "'All but 9' means 9 survived.",
+          "points": 2
+        },
+        {
+          "id": "lp_004",
+          "type": "fill_blank",
+          "difficulty": "medium",
+          "question": "I am an odd number. Take away one letter and I become even. What number am I?",
+          "answer": "seven",
+          "explanation": "Remove 's' from 'seven' and you get 'even'",
+          "points": 2
+        },
+        {
+          "id": "lp_005",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "If you have 3 apples and you take away 2, how many do you have?",
+          "options": ["1", "2", "3", "5"],
+          "answer": "2",
+          "explanation": "You took 2, so YOU have 2. The pile has 1 left.",
+          "points": 2
+        }
+      ]
+    }
+  }
+}

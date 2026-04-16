@@ -1,0 +1,89 @@
+[
+  {
+    "id": "ferryman_echo",
+    "name": "Ferryman's Echo",
+    "location": "whispering_creek",
+    "desc": "Not a person. A listening.",
+    "schedule": {"day": "whispering_creek", "night": "whispering_creek"},
+    "dialogue": {
+      "start": "greeting",
+      "nodes": {
+        "greeting": {
+          "text": "The creek answers: 'A voice for a crossing.'",
+          "options": [
+            {"text": "Ask about crossing", "next": "cross"},
+            {"text": "Ask about Doran", "next": "doran"}
+          ]
+        },
+        "cross": {
+          "text": "The creek answers: 'Pay the toll, or answer the riddle.'",
+          "options": [
+            {"text": "I'll pay", "check_item": "ferryman_coin", "success": "paid", "fail": "no_coin"},
+            {"text": "Ask the riddle", "next": "riddle"}
+          ]
+        },
+        "riddle": {
+          "text": "The creek asks: 'I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?'",
+          "puzzle": {
+            "answer": "echo",
+            "success_flag": "ferryman_riddle_solved",
+            "success_text": "The stones rise from the creek.",
+            "next": "solved"
+          }
+        },
+        "paid": {
+          "text": "The coin vanishes. Stones rise from the creek.",
+          "set_flag": "ferryman_paid",
+          "next": "solved"
+        },
+        "no_coin": {
+          "text": "The creek is silent. You have nothing it wants."
+        },
+        "solved": {
+          "text": "The crossing is open."
+        },
+        "doran": {
+          "text": "The creek whispers: 'He paid in boots. Walked north. Did not walk south.'"
+        }
+      }
+    }
+  },
+  {
+    "id": "doran_fused",
+    "name": "Doran",
+    "location": "forge_chamber",
+    "desc": "Bren's brother. His hands are part of the anvil now.",
+    "schedule": {"day": "forge_chamber", "night": "forge_chamber"},
+    "requires_flag": {"forge_drained": true},
+    "dialogue": {
+      "start": "intro",
+      "nodes": {
+        "intro": {
+          "text": "Doran's eyes are tired. The forge says: 'Another burden arrives.'",
+          "options": [
+            {"text": "Ask about the anvil", "next": "anvil"},
+            {"text": "Ask about the ember", "next": "ember"},
+            {"text": "Can I free you?", "next": "free"}
+          ]
+        },
+        "anvil": {
+          "text": "He cannot move. 'The forge took payment. I offered. It accepted.'",
+          "set_flag": "knows_doran_fate"
+        },
+        "ember": {
+          "text": "The forge says: 'Take it. The town will light again. And I will take another in forty years.'",
+          "options": [
+            {"text": "Take the Ember Seed", "action": "take_item", "item": "ember_seed", "next": "taken"}
+          ]
+        },
+        "free": {
+          "text": "The forge says: 'Break the chain, and the mountain drinks Aethel. Choose.'"
+        },
+        "taken": {
+          "text": "Doran sags. 'Go. Light it. Before I forget my name.'",
+          "set_flag": "doran_freed_temp"
+        }
+      }
+    }
+  }
+]
